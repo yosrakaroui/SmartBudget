@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "646222532978",
+    "project_id": "smart-budget-714b0",
+    "storage_bucket": "smart-budget-714b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:646222532978:android:0987208d62f44210944deb",
+        "android_client_info": {
+          "package_name": "com.smartbudget.smart_budget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8YB4_i1uhqL6H8aj7RPaCRs82zpQE7xQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
